@@ -1,0 +1,9 @@
+{
+  "name": "eaitong-agent-mvp",
+  "version": "1.0.0",
+  "description": "e爱通遗体捐献平台 Agent 驱动 MVP",
+  "scripts": {
+    "dev": "echo '请使用 HBuilderX 运行 UniApp 项目'"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,47 @@
+{
+  "collections": [
+    {
+      "name": "donation_users",
+      "fields": {
+        "name": "string",
+        "phone": "string",
+        "role": "string",
+        "createdAt": "number"
+      }
+    },
+    {
+      "name": "donation_bookings",
+      "fields": {
+        "userId": "string",
+        "contactName": "string",
+        "phone": "string",
+        "city": "string",
+        "remark": "string",
+        "status": "string",
+        "auditRemark": "string",
+        "createdAt": "number",
+        "updatedAt": "number"
+      }
+    },
+    {
+      "name": "donation_messages",
+      "fields": {
+        "userId": "string",
+        "title": "string",
+        "content": "string",
+        "type": "string",
+        "read": "boolean",
+        "createdAt": "number"
+      }
+    },
+    {
+      "name": "donation_checkins",
+      "fields": {
+        "userId": "string",
+        "scene": "string",
+        "code": "string",
+        "createdAt": "number"
+      }
+    }
+  ]
+}
